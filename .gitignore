@@ -1,0 +1,24 @@
+# Environment variables and virtual environments
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Logs and local files
+*.log
+*.local
